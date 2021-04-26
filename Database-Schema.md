@@ -42,6 +42,5 @@
 | id          | integer   | not null, serial, pk |
 | userId      | integer   | not null, fk         |
 | productId   | integer   | not null, fk         |
-| quantity    | integer   | not null             |
 * userId references users table
 * productId references products table
