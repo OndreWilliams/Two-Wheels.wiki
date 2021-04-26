@@ -1,4 +1,4 @@
-# User-Facing Routes
+# Routes
 
 ***
 ## `/`
