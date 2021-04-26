@@ -1,0 +1,1 @@
+Two Wheels is an Etsy clone themed for bikes and motorbikes, as well as gear and accessories for riding. In phase 1 of the project, all products available for purchase will be grouped together. In later stages of development, the app will be revised to separate bike and moto specific categories themed to  provide a greater sense of duality in line with the name "Two Wheels". 
