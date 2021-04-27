@@ -15,6 +15,7 @@
 | ----------- | --------- | -------------------- |
 | id          | integer   | not null, serial, pk |
 | name        | string    | not null             |
+| imageUrl    | string    | not null             |
 | description | string    | not null             |
 | price       | decimal   | not null             |
 | createdAt   | datetime  | not null             |
