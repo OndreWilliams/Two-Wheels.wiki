@@ -1,1 +1,1 @@
-Welcome to the React-Redux-Project wiki!
+Welcome to the Two Wheels wiki!
